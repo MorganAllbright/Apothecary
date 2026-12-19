@@ -10,6 +10,6 @@ public class ApothecaryTarget : TargetRules
 		Type = TargetType.Game;
 		DefaultBuildSettings = BuildSettingsVersion.V7;
 
-        ExtraModuleNames.AddRange(new string[] { "Apothecary", "ApothecaryEditor" });
+        ExtraModuleNames.AddRange(new string[] { "Apothecary"});
     }
 }
